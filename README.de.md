@@ -21,6 +21,15 @@
 
 ---
 
+## 📸 Bildschirmfotos
+
+<p align="center">
+<a href="screenshots/01.png"><img src="screenshots/01.png" width="49%" alt="Gruppenchat mit Antworten und Emojis" title="Gruppenchat mit Antworten und Emojis"></a>
+<a href="screenshots/02.png"><img src="screenshots/02.png" width="49%" alt="Bot mit Buttons fürs Smart Home" title="Bot mit Buttons fürs Smart Home"></a>
+<a href="screenshots/03.png"><img src="screenshots/03.png" width="49%" alt="Eigene Bots verwalten" title="Eigene Bots verwalten"></a>
+<a href="screenshots/04.png"><img src="screenshots/04.png" width="49%" alt="Einstellungen" title="Einstellungen"></a>
+</p>
+
 ## 📖 Über GLX Chat Windows
 
 GLX Chat für Windows ist dein eigener Messenger im eigenen Fenster, ganz ohne Browser. Die Nachrichten liegen auf deiner eigenen GLX Cloud mit Chat-Modul, nicht bei einem großen Anbieter.
